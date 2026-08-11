@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebApp\\EmptyWebApp.csproj": {}
+    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebApp\\EmptyWebApp.csproj": {
+    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebApp\\EmptyWebApp.csproj",
-        "projectName": "EmptyWebApp",
-        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebApp\\EmptyWebApp.csproj",
+        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj",
+        "projectName": "EmptyWebapp",
+        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj",
         "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebApp\\obj\\",
+        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

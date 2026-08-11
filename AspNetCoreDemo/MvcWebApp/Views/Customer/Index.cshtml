@@ -1,0 +1,9 @@
+@using MvcWebApp.Models;
+@model IEnumerable<Customer>
+
+
+@foreach (Customer customer in Model)
+{
+    <p>ID=@customer.Id,Name=@customer.Name,Email=@customer.Email,PhoneNumber=@customer.PhoneNumber</p>
+  
+}
