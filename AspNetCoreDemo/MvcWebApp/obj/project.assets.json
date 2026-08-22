@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MvcWebApp\\MvcWebApp.csproj",
+      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MvcWebApp\\MvcWebApp.csproj",
       "projectName": "MvcWebApp",
-      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MvcWebApp\\MvcWebApp.csproj",
+      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MvcWebApp\\MvcWebApp.csproj",
       "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MvcWebApp\\obj\\",
+      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MvcWebApp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

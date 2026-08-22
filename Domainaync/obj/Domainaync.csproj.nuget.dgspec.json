@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\Domainaync\\Domainaync.csproj": {}
+    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\Domainaync\\Domainaync.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\Domainaync\\Domainaync.csproj": {
+    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\Domainaync\\Domainaync.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\Domainaync\\Domainaync.csproj",
+        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\Domainaync\\Domainaync.csproj",
         "projectName": "Domainaync",
-        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\Domainaync\\Domainaync.csproj",
+        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\Domainaync\\Domainaync.csproj",
         "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\Domainaync\\obj\\",
+        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\Domainaync\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

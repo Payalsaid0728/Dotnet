@@ -88,11 +88,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\HRAsyncWebApi\\HRAsyncWebApi.csproj",
+      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\HRAsyncWebApi\\HRAsyncWebApi.csproj",
       "projectName": "HRAsyncWebApi",
-      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\HRAsyncWebApi\\HRAsyncWebApi.csproj",
+      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\HRAsyncWebApi\\HRAsyncWebApi.csproj",
       "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\HRAsyncWebApi\\obj\\",
+      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\HRAsyncWebApi\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -34,4 +34,9 @@ public class CustomersController : Controller
 
         return View();
     }
+
+    public IActionResult Profile()
+    {
+        return View();
+    }
 }

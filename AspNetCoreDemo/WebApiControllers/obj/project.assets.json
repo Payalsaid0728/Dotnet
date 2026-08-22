@@ -88,11 +88,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\WebApiControllers\\WebApiControllers.csproj",
+      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\WebApiControllers\\WebApiControllers.csproj",
       "projectName": "WebApiControllers",
-      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\WebApiControllers\\WebApiControllers.csproj",
+      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\WebApiControllers\\WebApiControllers.csproj",
       "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\WebApiControllers\\obj\\",
+      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\WebApiControllers\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj": {}
+    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj": {
+    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj",
+        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj",
         "projectName": "MinimalApi",
-        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj",
+        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MinimalApi\\MinimalApi.csproj",
         "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\MinimalApi\\obj\\",
+        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\MinimalApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

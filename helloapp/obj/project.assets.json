@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\helloapp\\helloapp.csproj",
+      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\helloapp.csproj",
       "projectName": "helloapp",
-      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\helloapp\\helloapp.csproj",
+      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\helloapp.csproj",
       "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\helloapp\\obj\\",
+      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

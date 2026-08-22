@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\ECommercePortal\\ECommercePortal.csproj": {}
+    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\ECommercePortal\\ECommercePortal.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\ECommercePortal\\ECommercePortal.csproj": {
+    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\ECommercePortal\\ECommercePortal.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\ECommercePortal\\ECommercePortal.csproj",
+        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\ECommercePortal\\ECommercePortal.csproj",
         "projectName": "ECommercePortal",
-        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\ECommercePortal\\ECommercePortal.csproj",
+        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\ECommercePortal\\ECommercePortal.csproj",
         "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\ECommercePortal\\obj\\",
+        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\ECommercePortal\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj",
+      "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj",
       "projectName": "EmptyWebapp",
-      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj",
+      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\EmptyWebapp.csproj",
       "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\obj\\",
+      "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\AspNetCoreDemo\\EmptyWebapp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"
