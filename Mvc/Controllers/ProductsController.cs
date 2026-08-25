@@ -8,8 +8,13 @@ public class ProductsController:Controller
         return View();
     }
     public IActionResult Create()
-    {
-        return View();
+   {    
+        Products theproduct = new Products();
+        theproduct.Id = 1;
+        theproduct.Name = "Laptop";
+        theproduct.Price = 1000;
+        theproduct.Description = "High-performance laptop";
+        return View(theproduct);
     }
 
 [HttpPost]
