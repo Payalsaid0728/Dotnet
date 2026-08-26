@@ -1,0 +1,15 @@
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.AssemblyInfoInputs.cache
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.AssemblyInfo.cs
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.csproj.CoreCompileInputs.cache
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.sourcelink.json
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\bin\Debug\net10.0\Ext.exe
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\bin\Debug\net10.0\Ext.deps.json
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\bin\Debug\net10.0\Ext.runtimeconfig.json
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\bin\Debug\net10.0\Ext.dll
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\bin\Debug\net10.0\Ext.pdb
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.dll
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\refint\Ext.dll
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.pdb
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\Ext.genruntimeconfig.cache
+C:\Users\asus\OneDrive\Desktop\github\TFLProject\Ext\obj\Debug\net10.0\ref\Ext.dll

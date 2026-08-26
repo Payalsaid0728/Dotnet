@@ -5,13 +5,20 @@
 @{
     List<string> items=ViewBag.items;
 }
-@* <form method="post">
+<form method="post">
     <div>
         <label for="Listbox">Selected Items</label>
-        <select id="Listbox" name="SelectedItems" size="4">
-            @foreach(var item in items){
-                <option value="@"
-            }
-        </select> *@
+        @Html.ListBox("SelectedItem",new SelectList(items))
     </div>
+
+    <div>
+        <label for="radio"> Select options
+            @Html.RadioButton("OS","Windows")
+            @Html.Label("Windows")
+
+            @Html.RadioButton("OS","Linux")
+            @Html.Label("Linux")
+        </label>
+    </div>
+  
 </form>
