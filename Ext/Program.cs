@@ -5,6 +5,7 @@ public class Program
     {
 
         PolicyService service= new PolicyService();
+        
 
 
     Policy p1 = new Policy(
@@ -17,7 +18,7 @@ public class Program
     new DateTime(2027, 1, 1),
     "Active");
 
-service.AddPolicy(p1);
+// service.AddPolicy(p1);
 
 Console.WriteLine(p1.IsActive());
 Console.WriteLine(p1.IsExpired());

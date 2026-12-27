@@ -1,0 +1,50 @@
+@baseUrl = http://localhost:5070
+@username = payal
+@password = {{$processEnv AUTH_PASSWORD}}
+
+### Log in
+# @name login
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "{{username}}",
+  "password": "{{password}}"
+}
+
+### Get all products
+GET {{baseUrl}}/api/products
+Authorization: Bearer {{login.response.body.accessToken}}
+
+### Get a product by ID
+GET {{baseUrl}}/api/products/1
+Authorization: Bearer {{login.response.body.accessToken}}
+
+### Create a product
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{login.response.body.accessToken}}
+Content-Type: application/json
+
+{
+  "productName": "Webcam",
+  "price": 3500,
+  "quantity": 12,
+  "category": "Accessories"
+}
+
+### Update a product
+PUT {{baseUrl}}/api/products/1
+Authorization: Bearer {{login.response.body.accessToken}}
+Content-Type: application/json
+
+{
+  "id": 1,
+  "productName": "Laptop",
+  "price": 55000,
+  "quantity": 8,
+  "category": "Electronics"
+}
+
+### Delete a product
+DELETE {{baseUrl}}/api/products/1
+Authorization: Bearer {{login.response.body.accessToken}}
