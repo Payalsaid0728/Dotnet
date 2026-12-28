@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\helloapp.csproj": {}
+    "C:\\Users\\payal\\OneDrive\\Desktop\\github\\Dotnet\\helloapp\\helloapp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\helloapp.csproj": {
+    "C:\\Users\\payal\\OneDrive\\Desktop\\github\\Dotnet\\helloapp\\helloapp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\helloapp.csproj",
+        "projectUniqueName": "C:\\Users\\payal\\OneDrive\\Desktop\\github\\Dotnet\\helloapp\\helloapp.csproj",
         "projectName": "helloapp",
-        "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\helloapp.csproj",
-        "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asus\\OneDrive\\Desktop\\github\\TFLProject\\helloapp\\obj\\",
+        "projectPath": "C:\\Users\\payal\\OneDrive\\Desktop\\github\\Dotnet\\helloapp\\helloapp.csproj",
+        "packagesPath": "C:\\Users\\payal\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\payal\\OneDrive\\Desktop\\github\\Dotnet\\helloapp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\payal\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

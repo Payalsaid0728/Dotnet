@@ -5,7 +5,7 @@ public class SavingAccount : Account
     public override void ProcessTransaction(Decimal amount)
     {
        Balance += amount;
-       Balance+= Balance*IntrestRate;
+       Balance += Balance*IntrestRate;
        Console.WriteLine($" Saving Account: deposited:{amount},New balance:{Balance}");
     }
 }
