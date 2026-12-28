@@ -24,11 +24,11 @@ public sealed class UserRepository: IUserRepository
                 email VARCHAR(255) NOT NULL
             );
             """;
-        using var connection= new MySqlConnection(_connectionString);
-        using var command = new MySqlCommand(sql,connection);
+        using ( var connection= new MySqlConnection(_connectionString)){
+        var command = new MySqlCommand(sql,connection);
         connection.Open();
         command.ExecuteNonQuery();
-
+        }
     }
 
     public IReadOnlyList<User> GetAll()
@@ -58,37 +58,38 @@ public sealed class UserRepository: IUserRepository
         public bool Add(User user)
     {
         const string sql = "INSERT INTO users (name, email) VALUES (@name, @email)";
-        using var connection = new MySqlConnection(_connectionString);
-        using var command = new MySqlCommand(sql, connection);
+        using ( var connection = new MySqlConnection(_connectionString)){
+         var command = new MySqlCommand(sql, connection);
         command.Parameters.AddWithValue("@name", user.Name);
         command.Parameters.AddWithValue("@email", user.Email);
         connection.Open();
-
+        
         return command.ExecuteNonQuery() == 1;
+        }
     }
 
       public bool Update(User user)
     {
         const string sql = "UPDATE users SET name = @name, email = @email WHERE id = @id";
-        using var connection = new MySqlConnection(_connectionString);
-        using var command = new MySqlCommand(sql, connection);
+        using (var connection = new MySqlConnection(_connectionString)){
+         var command = new MySqlCommand(sql, connection);
         command.Parameters.AddWithValue("@id", user.Id);
         command.Parameters.AddWithValue("@name", user.Name);
         command.Parameters.AddWithValue("@email", user.Email);
         connection.Open();
 
         return command.ExecuteNonQuery() == 1;
-
+        }
     }
     public bool Delete(int id)
     {
         const string sql="DELETE FROM users WHERE id=@id";
-        using var connection=new MySqlConnection(_connectionString);
-        using var command=new MySqlCommand(sql,connection);
+        using (var connection=new MySqlConnection(_connectionString)){
+        var command=new MySqlCommand(sql,connection);
         command.Parameters.AddWithValue("@id",id);
         connection.Open();
-
+        
         return command.ExecuteNonQuery()==1;
-    }
+    }}
 
 }
