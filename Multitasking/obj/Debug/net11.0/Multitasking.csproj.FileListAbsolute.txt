@@ -1,0 +1,17 @@
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\bin\Debug\net11.0\Multitasking.exe
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\bin\Debug\net11.0\Multitasking.deps.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\bin\Debug\net11.0\Multitasking.runtimeconfig.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\bin\Debug\net11.0\Multitasking.runtimeconfig.dev.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\bin\Debug\net11.0\Multitasking.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\bin\Debug\net11.0\Multitasking.pdb
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.AssemblyInfoInputs.cache
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.AssemblyInfo.cs
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.csproj.CoreCompileInputs.cache
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.sourcelink.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\refint\Multitasking.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.pdb
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitasking.genruntimeconfig.cache
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\ref\Multitasking.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Multitasking\obj\Debug\net11.0\Multitas.53B28D55.Up2Date
