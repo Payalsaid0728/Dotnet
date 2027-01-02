@@ -1,0 +1,17 @@
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\bin\Debug\net11.0\delegates3.exe
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\bin\Debug\net11.0\delegates3.deps.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\bin\Debug\net11.0\delegates3.runtimeconfig.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\bin\Debug\net11.0\delegates3.runtimeconfig.dev.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\bin\Debug\net11.0\delegates3.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\bin\Debug\net11.0\delegates3.pdb
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.AssemblyInfoInputs.cache
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.AssemblyInfo.cs
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.csproj.CoreCompileInputs.cache
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.sourcelink.json
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\refint\delegates3.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.pdb
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.genruntimeconfig.cache
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\ref\delegates3.dll
+C:\Users\payal\OneDrive\Desktop\github\Dotnet\Delegates\delegates3\obj\Debug\net11.0\delegates3.csproj.Up2Date
